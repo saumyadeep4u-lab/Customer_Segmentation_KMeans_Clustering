@@ -9,6 +9,7 @@ Customers can be grouped into 3 segments based on age and experience
 ✅ Silhouette score helps validate cluster quality
 
 Step-by-Step Workflow in the File
+
 A) Import Libraries
 
 Imported required libraries for:
@@ -25,13 +26,17 @@ Visualization
 
 Purpose: Prepare environment for ML workflow.
 
+
 B) Load Dataset
+
 
 Loaded the customer dataset into a dataframe.
 
 Purpose: Bring data into Python for analysis.
 
+
 C) Feature Selection
+
 
 Selected only:
 
@@ -43,7 +48,9 @@ Purpose:
 
 Focus clustering on meaningful numerical features and simplify visualization.
 
+
 D) Handle Missing Values
+
 
 Used median imputation.
 
@@ -53,7 +60,9 @@ Median handles outliers better than mean
 
 Required because models cannot handle null values
 
+
 E) Feature Scaling
+
 
 Applied StandardScaler using ColumnTransformer / Pipeline.
 
@@ -61,7 +70,9 @@ Purpose:
 
 K-Means uses distance, so scaling prevents one feature from dominating.
 
+
 F) Data Processing Pipeline
+
 
 Created a preprocessing pipeline that:
 
@@ -73,7 +84,9 @@ Purpose:
 
 Clean, reusable, industry-standard workflow.
 
+
 G) Finding Optimal Number of Clusters (K)
+
 
 Ran a loop from K = 2 to 30 and calculated:
 
@@ -85,6 +98,7 @@ Purpose:
 
 Determine the best number of clusters scientifically.
 
+
 H) Selecting Best K
 
 Based on results, chose:
@@ -94,7 +108,9 @@ K = 3
 Meaning:
 
 Customers naturally form three groups.
+
 I) Train Final K-Means Model
+
 
 Trained the model again using the chosen K.
 
@@ -102,7 +118,9 @@ Purpose:
 
 Build final segmentation model.
 
+
 J) Assign Cluster Labels
+
 
 Added cluster numbers to the dataframe.
 
@@ -110,7 +128,9 @@ Purpose:
 
 Identify which customer belongs to which segment.
 
+
 K) Visualization
+
 
 Plotted:
 
@@ -122,7 +142,9 @@ See cluster separation
 
 Understand patterns visually
 
+
 L) Cluster Analysis
+
 
 Checked:
 
